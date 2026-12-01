@@ -21,11 +21,15 @@ Prolonged smartphone and tablet exposure among children often leads to Computer 
 
 ```text
 CareCircle/
-├── CareCircleChildApp/       # Background computer vision, blink/distance tracking & usage monitoring app
-├── CareCircleParentApp/      # Supervisory dashboard, live screen viewer & remote control app
-├── screenshots/              # UI screenshots of Parent & Child apps
+├── java/com/example/
+│   ├── carecirclechildapp/    # Background computer vision, blink/distance tracking & usage monitoring
+│   └── carecircleparentapp/   # Supervisory dashboard, live screen viewer & remote control
+├── res/                       # XML layouts, drawables, themes & navigation resources
+├── AndroidManifest.xml        # Permissions & background service declarations
+├── build.gradle.kts           # App & project-level Gradle dependencies
 └── README.md
 ```
+
 
 ---
 
