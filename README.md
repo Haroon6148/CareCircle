@@ -13,21 +13,7 @@ Prolonged smartphone and tablet exposure among children often leads to Computer 
 3. **Screen-Time Analytics & Remote Controls:** Tracks app usage (`AppUsageMonitorService.kt`), detects uninstall attempts (`UninstallDetectService.kt`), and allows parents to remotely lock the device (`ManualLockService.kt`, `LockScreenActivity.kt`) or restrict specific apps (`RestrictedAppActivity.kt`).
 4. **Cloud Synchronization & Instant Alerts:** Powered by **Firebase Authentication, Cloud Firestore, and Firebase Cloud Messaging (FCM)** for real-time data syncing and push alerts.
 
----
 
-## 📱 App Screenshots
-
-| Parent Login | Family Dashboard |
-| :---: | :---: |
-| <img src="screenshots/parent_login.png" width="250"/> | <img src="screenshots/family_dashboard.png" width="250"/> |
-
-| Real-Time Alerts | Live Screen Supervision (WebRTC) |
-| :---: | :---: |
-| <img src="screenshots/alerts_list.png" width="250"/> | <img src="screenshots/live_screen_monitoring.png" width="250"/> |
-
-| Child Monitoring Dashboard | Visual Fatigue / Distance Alert |
-| :---: | :---: |
-| <img src="screenshots/child_dashboard.png" width="250"/> | <img src="screenshots/eye_warning_alert.png" width="250"/> |
 
 ---
 
