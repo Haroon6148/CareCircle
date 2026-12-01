@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_medium">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textSize="24sp"
+            android:layout_marginTop="@dimen/margin_small"
+            android:fontFamily="@font/public_sans_bold"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Account Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/account"
+            android:textSize="18sp"
+            android:fontFamily="@font/public_sans_bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Email Setting -->
+        <LinearLayout
+            android:id="@+id/linearLayoutEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/email"
+                android:textSize="14sp"
+                android:fontFamily="@font/public_sans_medium"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:id="@+id/parentEmail"
+                android:layout_height="wrap_content"
+                android:text="xyz@email.com"
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary"
+                android:fontFamily="@font/public_sans"
+                android:layout_marginTop="4dp"/>
+
+            <!-- ProgressBar for user details loading -->
+            <ProgressBar
+                android:id="@+id/user_progress_bar"
+                style="?android:attr/progressBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- Password Setting -->
+        <LinearLayout
+            android:id="@+id/linearLayoutName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/username"
+                android:textSize="14sp"
+                android:fontFamily="@font/public_sans_medium"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:id="@+id/username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="********"
+                android:textSize="16sp"
+                android:fontFamily="@font/public_sans"
+                android:textColor="@color/textSecondary"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Devices Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/devices"
+            android:textSize="18sp"
+            android:fontFamily="@font/public_sans_bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Linked Devices -->
+        <LinearLayout
+            android:id="@+id/linearLayoutDevices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/linked_devices"
+                android:textSize="14sp"
+                android:fontFamily="@font/public_sans_medium"
+                android:textColor="@color/black"/>
+
+            <Spinner
+                android:id="@+id/spinnerChildren"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small"
+                android:spinnerMode="dropdown" />
+
+            <!-- ProgressBar for children list loading -->
+            <ProgressBar
+                android:id="@+id/spinner_progress_bar"
+                style="?android:attr/progressBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- App Preferences Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_preferences"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/public_sans_bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- App Settings -->
+        <LinearLayout
+            android:id="@+id/linearLayoutAppSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_settings"
+                android:textSize="14sp"
+                android:fontFamily="@font/public_sans_medium"
+                android:textColor="@color/black"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/manage_app_specific_settings"
+                android:textSize="16sp"
+                android:textColor="@color/textSecondary"
+                android:fontFamily="@font/public_sans"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/linkNewChild"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_large"
+            android:text="@string/link_new_child"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/buttonColor"
+            android:elevation="8dp"
+            app:cornerRadius="@dimen/button_radius"
+            android:textSize="@dimen/text_button"
+            android:fontFamily="@font/public_sans_medium" />
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:text="@string/logout"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/red"
+            android:elevation="8dp"
+            app:cornerRadius="@dimen/button_radius"
+            android:textSize="@dimen/text_button"
+            android:fontFamily="@font/public_sans_medium" />
+
+    </LinearLayout>
+</ScrollView>
