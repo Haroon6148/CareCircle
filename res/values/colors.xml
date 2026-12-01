@@ -11,10 +11,14 @@
     <color name="gray_light">#F2F2F2</color>
     <color name="red">#FFC62828</color>
     <color name="textSecondary">#FF808080</color>
-    <color name="gray">#BDBDBD</color>
     <color name="buttonColor">#1A78E5</color>
     <color name="background">#FFFFFF</color>
     <color name="textPrimary">#000000</color>
-    <!--    <color name="textSecondary">#555555</color>-->
+<!--    <color name="textSecondary">#555555</color>-->
+    <color name="buttonColorPressed">#1565C0</color>
+    <color name="buttonColorDisabled">#80BBDEFB</color>
+    <color name="textHint">#61000000</color>
+    <color name="dividerColor">#1F000000</color>
+
 
 </resources>
